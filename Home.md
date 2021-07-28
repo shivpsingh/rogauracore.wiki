@@ -2,6 +2,9 @@ Welcome to the rogauracore wiki!
 
 # Shell Functions
 
+## Initialise keyboard
+
+```bash
 klinit() {
     ROG="$(which rogauracore)"
     
@@ -26,3 +29,4 @@ klon() {
     ROG="$(which rogauracore)"
     $ROG brightness 3
 }
+```
